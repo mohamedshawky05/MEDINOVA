@@ -1,0 +1,169 @@
+.hero-section {
+  min-height: 100vh;
+  background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1586773860418-d37222d8fce3")
+    center/cover no-repeat;
+  padding-top: 100px; /* navbar fixed */
+}
+/* About */
+.about-section {
+  background-color: #f8f9fa;
+}
+
+.about-icon {
+  background: #eef9ff;
+  border-radius: 50%;
+  padding: 30px 15px;
+}
+
+.about-icon i {
+  font-size: 32px;
+  color: #17a2b8;
+}
+
+/* services */
+.services-section {
+  background-color: #ffffff;
+}
+
+.service-card {
+  background: #f1f7fb;
+  padding: 40px 25px;
+  border-radius: 15px;
+  transition: all 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+}
+
+.service-icon {
+  width: 110px;
+  height: 80px;
+  background: #17a2b8;
+  border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.service-icon i {
+  font-size: 32px;
+  color: #fff;
+}
+/* appointment */
+.appointment-section {
+  background-color: #17c1d8;
+}
+
+.appointment-form .form-control,
+.appointment-form .form-select {
+  height: 55px;
+  border-radius: 10px;
+  background: #f1f7fb;
+  border: none;
+}
+
+.appointment-form .form-control:focus,
+.appointment-form .form-select:focus {
+  box-shadow: none;
+}
+/* medicalpacker */
+.packages-section {
+  background: #fff;
+}
+
+.package-card {
+  background: #f1f7fb;
+  padding: 30px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.package-card:hover {
+  transform: translateY(-10px);
+}
+
+.package-header {
+  background: #1f2b6c;
+  color: #fff;
+  padding: 30px 20px;
+  border-radius: 12px;
+}
+
+.package-header h2 {
+  font-size: 40px;
+}
+
+.package-header small {
+  font-size: 14px;
+}
+
+.package-card ul li {
+  margin: 10px 0;
+  color: #6c757d;
+}
+
+.nav-btn {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: none;
+  background: #17c1d8;
+  color: #fff;
+  font-size: 18px;
+}
+
+.nav-btn:hover {
+  background: #139bad;
+}
+/* FindDoctorHero */
+.find-doctor-hero {
+  min-height: 100vh;
+  background-color: #19c1d8;
+  color: #fff;
+}
+
+.find-doctor-hero h1 {
+  color: #0b1c39;
+}
+
+.find-doctor-hero .badge {
+  background: transparent;
+  color: #fff;
+  border-bottom: 2px solid #fff;
+  border-radius: 0;
+  font-size: 14px;
+}
+
+.search-box {
+  max-width: 800px;
+}
+/* testimonials */
+.testimonial-swiper .swiper-pagination-bullet {
+  width: 14px;
+  height: 14px;
+  background: #19c1d8;
+  opacity: 0.4;
+}
+
+.testimonial-swiper .swiper-pagination-bullet-active {
+  opacity: 1;
+}
+
+.quote-icon {
+  position: absolute;
+  bottom: -10px;
+  right: 10px;
+  background: #19c1d8;
+  color: #fff;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+
